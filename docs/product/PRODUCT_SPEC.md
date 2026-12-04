@@ -32,7 +32,7 @@ VYUHRA encompasses ten interconnected functional domains:
 2. **Cross-Platform Conversation Analysis:** Connecting related topics, narratives, and cultural moments across multiple supported platforms to form a unified view of how conversations evolve and travel.
 3. **Brand and Competitor Intelligence:** Tracking and analysing competitors' messaging, content cadence, creative patterns, offers, and creator partnerships alongside the brand's own positioning.
 4. **Organic Marketing Strategy:** Evaluating opportunities against brand identity, target audience, product catalog, and campaign objectives to formulate actionable organic content and distribution strategies.
-5. **AI Creative and Video Production:** Generating hooks, scripts, captions, storyboards, creative drafts, and multi-variant concepts tailored to formats such as Reels, Shorts, and digital advertisements.
+5. **AI Creative and Video Production:** Supports actual creative asset production—not merely instructions or storyboards for external creation—covering both **text-based creative generation** (hooks, captions, scripts, storyboards, ad copy, creative concepts, and multi-variant drafts) and **actual media generation** (AI-generated images, video assets, and other visual creative outputs wherever supported by integrated models and tools), tailored to formats such as Reels, Shorts, and digital advertisements, subject to explicit model/tool limitations and human review and approval.
 6. **Paid Advertising Intelligence:** Analysing accessible ad creatives and paid campaign metrics to identify performance patterns, creative fatigue, and structured experimentation opportunities.
 7. **Influencer and Partnership Intelligence:** Discovering and evaluating relevant creators, sponsorships, and brand collaboration opportunities aligned with brand values and campaign goals.
 8. **Campaign Performance and Learning:** Evaluating completed and ongoing campaign outcomes, isolating successful and unsuccessful patterns, and feeding structured learnings back into future strategy and creative generation.
@@ -58,9 +58,11 @@ VYUHRA's intelligence is organized into **seven logical agents**.
 - **Outputs:** Explainable strategic briefs and campaign proposals grounded in brand memory and observed evidence.
 
 ### 3.3 Creative Production Agent
-- **Responsibility:** Translates approved strategies and briefs into concrete creative drafts and variants.
-- **Supported Formats:** Hooks, short-form video scripts, captions, storyboards, ad copy, and creative variants tailored for formats such as Reels, Shorts, and paid social/display advertisements.
-- **Outputs:** Editable, review-ready creative packages tagged with the strategic rationale and brand guidelines they follow.
+- **Responsibility:** Translates approved strategies and briefs into concrete creative drafts, variants, and actual media assets—supporting end-to-end creative asset production rather than only providing instructions or storyboards for assets that humans must create elsewhere.
+- **Text-Based Creative Generation:** Hooks, captions, short-form video scripts, storyboards, ad copy, creative concepts, and multi-variant drafts tailored for formats such as Reels, Shorts, and paid social/display advertisements.
+- **Media Asset Generation:** Actual AI-generated images, video assets, and other visual creative outputs, wherever supported by integrated generation models and tools.
+- **Model & Tool Limitations:** Visual, image, and video generation capabilities are explicitly bounded by what integrated generation providers and models support; unsupported formats or fidelity constraints must be surfaced transparently rather than promised.
+- **Outputs:** Editable, review-ready text and media creative packages tagged with the strategic rationale, brand guidelines followed, and generation provenance, requiring human review and approval before use or publishing.
 
 ### 3.4 Paid Advertising Intelligence Agent
 - **Responsibility:** Analyses accessible ad creatives (own and, where permitted, public ad libraries) and paid campaign performance metrics.
@@ -172,9 +174,9 @@ The following boundaries and operating principles are mandatory across all produ
 3. The proposal is presented with supporting evidence, explicit assumptions, confidence level, estimated impact, and limitations for human review and approval.
 
 ### 6.7 Creative Generation and Approval
-1. Once a strategy or brief is approved (or requested directly), the **Creative Production Agent** generates format-specific assets: hooks, scripts, captions, storyboards, and ad variants (e.g., Reels, Shorts, paid social).
-2. A human marketer reviews, edits, approves, or rejects each draft.
-3. Approval/rejection decisions and optional feedback are recorded in **Brand Memory**; no asset is published without explicit human approval.
+1. Once a strategy or brief is approved (or requested directly), the **Creative Production Agent** produces format-specific creative outputs covering both **text-based creatives** (hooks, captions, scripts, storyboards, ad copy, creative concepts, and variants) and **actual media assets** (AI-generated images, video assets, and other visual creative outputs where supported by integrated models and tools, with any model or provider limitations surfaced explicitly).
+2. A human marketer reviews, edits (or requests regeneration/refinement of), approves, or rejects each text draft and generated media asset.
+3. Approval/rejection decisions and optional feedback are recorded in **Brand Memory**; no text or media asset is published without explicit human approval.
 
 ### 6.8 Paid Advertising Analysis
 1. For brands with connected authorized ad accounts or accessible ad data, the **Paid Advertising Intelligence Agent** ingests campaign metrics and creative metadata.
